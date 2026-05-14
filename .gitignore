@@ -1,3 +1,5 @@
 .env
 __pycache__/
 test_results_*.json
+__pycache__/
+test_results_*.json
